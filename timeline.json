@@ -1,15 +1,15 @@
 [
   {
+    "platform": "Steam",
+    "timestamp": "2026-11-29T14:48:33.000Z",
+    "content": "Magical Girl Witch Trials をプレイしました",
+    "url": "https://store.steampowered.com/app/3101040/"
+  },
+  {
     "platform": "Bluesky",
     "timestamp": "2026-11-29T08:27:36.758Z",
     "content": "古文読んでると、意味は通じてて読めるのに今の日本語と全然別の言語ではあるのがおもろい、ここからグラデーションを経て今の日本語になってる感じもそんなにしないから余計にわからん、どういう変遷でこうなったんだよ",
     "url": "https://bsky.app/profile/did:plc:k4g5hz4ftdqedpb4fh6jo6fs/post/3n3gscfzdsk2y"
-  },
-  {
-    "platform": "Steam",
-    "timestamp": "2026-11-29T07:17:27.000Z",
-    "content": "Magical Girl Witch Trials をプレイしました",
-    "url": "https://store.steampowered.com/app/3101040/"
   },
   {
     "platform": "Spotify",
@@ -100,17 +100,5 @@
     "timestamp": "2026-11-23T08:46:47.553Z",
     "content": "メールアドレス、サブでちょっとアブなそうなサイトに登録してるけど、メインよりはるかに使用頻度は低いのに迷惑メールは60倍ぐらいくるから、マジでそういうことだぞ〜と思って使っている、これ別に本当に危ないであろうサイトは捨てアド作るから、ふるいにかけてこれだぞ…",
     "url": "https://bsky.app/profile/did:plc:k4g5hz4ftdqedpb4fh6jo6fs/post/3n2xqkzqwhk2m"
-  },
-  {
-    "platform": "Bluesky",
-    "timestamp": "2026-11-22T11:56:42.656Z",
-    "content": "でもGeminiのアプリを見てる感じArgon使わずにNeon使わせたいんだろうな… もうこの躍進、ちゃんと環境構築しようだとか腰を据えてだとか、そんなこと考えない方がいいな、バイブスバイブス……",
-    "url": "https://bsky.app/profile/did:plc:k4g5hz4ftdqedpb4fh6jo6fs/post/3n2vkpv6clk2k"
-  },
-  {
-    "platform": "Bluesky",
-    "timestamp": "2026-11-22T11:46:55.857Z",
-    "content": "ArgonのWeekly Limit、全然いつどういう理由でResetかかってるか全然読めないな… 使えるのはありがたいんだけど…Antigravityの使用量上限を常駐では確認してないからいきなり使えるの…もっとプロジェクト短縮できるじゃんの気持ちとか…",
-    "url": "https://bsky.app/profile/did:plc:k4g5hz4ftdqedpb4fh6jo6fs/post/3n2vk6evxkk2k"
   }
 ]
