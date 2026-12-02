@@ -1,9 +1,15 @@
 [
   {
     "platform": "Steam",
-    "timestamp": "2026-12-01T14:16:12.000Z",
+    "timestamp": "2026-12-02T12:40:09.000Z",
     "content": "Magical Girl Witch Trials をプレイしました",
     "url": "https://store.steampowered.com/app/3101040/"
+  },
+  {
+    "platform": "Spotify",
+    "timestamp": "2026-12-01T11:31:08.896Z",
+    "content": "Kana Hanazawa の「I LOVE NEW DAY !」を聴きました",
+    "url": "https://open.spotify.com/track/6mFM8b4TlHUVQtz7EEbso7"
   },
   {
     "platform": "Spotify",
@@ -58,12 +64,6 @@
     "timestamp": "2026-11-30T20:55:52.708Z",
     "content": "Kana Hanazawa の「Eeny, meeny, miny, moe」を聴きました",
     "url": "https://open.spotify.com/track/6KixAj6aLyHcMQvMxGW5YD"
-  },
-  {
-    "platform": "Spotify",
-    "timestamp": "2026-11-30T20:51:47.211Z",
-    "content": "Kana Hanazawa の「パパ、アイ・ラブ・ユー！！」を聴きました",
-    "url": "https://open.spotify.com/track/4Nwhw2QHQiW5sQ38R5Ix7u"
   },
   {
     "platform": "Pinterest",
