@@ -1,5 +1,17 @@
 [
   {
+    "platform": "Spotify",
+    "timestamp": "2026-12-04T15:52:02.143Z",
+    "content": "nite pianos の「Yesterday's Candy」を聴きました",
+    "url": "https://open.spotify.com/track/2bmuT9vkoa76uU0paXJlEj"
+  },
+  {
+    "platform": "Steam",
+    "timestamp": "2026-12-04T13:19:26.000Z",
+    "content": "Deviation Game をプレイしました",
+    "url": "https://store.steampowered.com/app/3104020/"
+  },
+  {
     "platform": "Steam",
     "timestamp": "2026-12-02T15:41:09.000Z",
     "content": "Magical Girl Witch Trials をプレイしました",
@@ -58,12 +70,6 @@
     "timestamp": "2026-11-30T20:57:27.706Z",
     "content": "Kana Hanazawa の「粉雪」を聴きました",
     "url": "https://open.spotify.com/track/1wVuortvIjlIwsNBv3UieU"
-  },
-  {
-    "platform": "Spotify",
-    "timestamp": "2026-11-30T20:55:52.708Z",
-    "content": "Kana Hanazawa の「Eeny, meeny, miny, moe」を聴きました",
-    "url": "https://open.spotify.com/track/6KixAj6aLyHcMQvMxGW5YD"
   },
   {
     "platform": "Pinterest",
