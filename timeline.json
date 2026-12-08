@@ -1,6 +1,24 @@
 [
   {
     "platform": "Spotify",
+    "timestamp": "2026-12-07T16:06:02.958Z",
+    "content": "Cornelius の「サウナ好きすぎ、より深く」を聴きました",
+    "url": "https://open.spotify.com/track/3BkCqKn1oS3FKzOT2yRZH6"
+  },
+  {
+    "platform": "Spotify",
+    "timestamp": "2026-12-07T16:01:37.781Z",
+    "content": "Cornelius の「Heaven Is Waiting」を聴きました",
+    "url": "https://open.spotify.com/track/3ybu0re1WrdQdtbzLekvOD"
+  },
+  {
+    "platform": "Spotify",
+    "timestamp": "2026-12-07T15:59:24.007Z",
+    "content": "Cornelius の「Sketch For Spring」を聴きました",
+    "url": "https://open.spotify.com/track/6CIOm6USBTeIgTgEBh3GFN"
+  },
+  {
+    "platform": "Spotify",
     "timestamp": "2026-12-07T15:56:21.805Z",
     "content": "Cornelius の「Quantum Ghost」を聴きました",
     "url": "https://open.spotify.com/track/5sea873NZEvDV4V8BiM1UG"
@@ -42,24 +60,6 @@
     "url": "https://open.spotify.com/track/71S0G3BGlnMrQItsjyjuMw"
   },
   {
-    "platform": "Spotify",
-    "timestamp": "2026-12-07T15:09:51.692Z",
-    "content": "Cornelius の「Aeons」を聴きました",
-    "url": "https://open.spotify.com/track/6EGhO9ARJ7epFKpEQmUMem"
-  },
-  {
-    "platform": "Spotify",
-    "timestamp": "2026-12-07T15:06:15.398Z",
-    "content": "Cornelius の「You Make Me Cyborg」を聴きました",
-    "url": "https://open.spotify.com/track/4FVJGm9rlDhgt8zyFquV9R"
-  },
-  {
-    "platform": "Spotify",
-    "timestamp": "2026-12-07T15:02:53.692Z",
-    "content": "Cornelius の「まざらない」を聴きました",
-    "url": "https://open.spotify.com/track/2hjDESuFlkZLibXeCDpVQc"
-  },
-  {
     "platform": "Steam",
     "timestamp": "2026-12-07T14:22:44.000Z",
     "content": "Magical Girl Witch Trials をプレイしました",
@@ -70,29 +70,5 @@
     "timestamp": "2026-12-04T13:19:26.000Z",
     "content": "Deviation Game をプレイしました",
     "url": "https://store.steampowered.com/app/3104020/"
-  },
-  {
-    "platform": "Pinterest",
-    "timestamp": "2026-11-30T20:01:27.000Z",
-    "content": "「ユニセックス スピードキャット OG スニーカー, For All Time Red-PUMA White, extralarge-JPN」をピンしました",
-    "url": "https://jp.pinterest.com/pin/449726712814215565/"
-  },
-  {
-    "platform": "Pinterest",
-    "timestamp": "2026-11-30T19:59:58.000Z",
-    "content": "「Scuderia Ferrari HP Speedcat Pro (LH) Sneakers Men - Sport Red-PUMA White」をピンしました",
-    "url": "https://jp.pinterest.com/pin/449726712814215539/"
-  },
-  {
-    "platform": "Pinterest",
-    "timestamp": "2026-11-30T19:49:58.000Z",
-    "content": "「 」をピンしました",
-    "url": "https://jp.pinterest.com/pin/449726712814215359/"
-  },
-  {
-    "platform": "GitHub",
-    "timestamp": "2026-11-30T19:46:56Z",
-    "content": "masterflai/pmca-re-reloaded をStarしました",
-    "url": "https://github.com/masterflai/pmca-re-reloaded"
   }
 ]
