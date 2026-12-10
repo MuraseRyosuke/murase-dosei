@@ -1,5 +1,17 @@
 [
   {
+    "platform": "Steam",
+    "timestamp": "2026-12-10T13:42:45.000Z",
+    "content": "Magical Girl Witch Trials をプレイしました",
+    "url": "https://store.steampowered.com/app/3101040/"
+  },
+  {
+    "platform": "Bluesky",
+    "timestamp": "2026-12-10T09:04:22.055Z",
+    "content": "X、見てほしいのにブーストしたら「ブースト済み」って出てくるの（今は）うさんくさくて何が正しいんだかわからん、ネットリテラシーってなんなんだ？？",
+    "url": "https://bsky.app/profile/did:plc:k4g5hz4ftdqedpb4fh6jo6fs/post/3n4cjib7hj22l"
+  },
+  {
     "platform": "Spotify",
     "timestamp": "2026-12-10T04:27:53.439Z",
     "content": "DE DE MOUSE の「nice avalanche」を聴きました",
@@ -58,12 +70,6 @@
     "timestamp": "2026-12-10T03:43:48.463Z",
     "content": "DE DE MOUSE の「bent」を聴きました",
     "url": "https://open.spotify.com/track/62CqgFhSbjpFyRtSp3DSqs"
-  },
-  {
-    "platform": "Steam",
-    "timestamp": "2026-12-09T15:01:25.000Z",
-    "content": "Magical Girl Witch Trials をプレイしました",
-    "url": "https://store.steampowered.com/app/3101040/"
   },
   {
     "platform": "Steam",
