@@ -1,9 +1,21 @@
 [
   {
+    "platform": "GitHub",
+    "timestamp": "2026-12-11T02:43:27Z",
+    "content": "WaveLauncher/WaveLauncher をStarしました",
+    "url": "https://github.com/WaveLauncher/WaveLauncher"
+  },
+  {
     "platform": "Steam",
     "timestamp": "2026-12-10T13:42:45.000Z",
     "content": "Magical Girl Witch Trials をプレイしました",
     "url": "https://store.steampowered.com/app/3101040/"
+  },
+  {
+    "platform": "Spotify",
+    "timestamp": "2026-12-10T11:59:12.651Z",
+    "content": "DE DE MOUSE の「farewell holiday!」を聴きました",
+    "url": "https://open.spotify.com/track/2RRxlIabqIw421iIXA2013"
   },
   {
     "platform": "Bluesky",
@@ -64,12 +76,6 @@
     "timestamp": "2026-12-10T03:48:37.204Z",
     "content": "DE DE MOUSE の「dream you up」を聴きました",
     "url": "https://open.spotify.com/track/3s8VpQEqjlM0mYSQ8mPfFl"
-  },
-  {
-    "platform": "Spotify",
-    "timestamp": "2026-12-10T03:43:48.463Z",
-    "content": "DE DE MOUSE の「bent」を聴きました",
-    "url": "https://open.spotify.com/track/62CqgFhSbjpFyRtSp3DSqs"
   },
   {
     "platform": "Steam",
