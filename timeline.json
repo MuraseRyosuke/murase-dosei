@@ -1,5 +1,17 @@
 [
   {
+    "platform": "Steam",
+    "timestamp": "2026-12-12T15:36:47.000Z",
+    "content": "Magical Girl Witch Trials をプレイしました",
+    "url": "https://store.steampowered.com/app/3101040/"
+  },
+  {
+    "platform": "Spotify",
+    "timestamp": "2026-12-12T09:56:27.525Z",
+    "content": "DE DE MOUSE の「flicks tonight」を聴きました",
+    "url": "https://open.spotify.com/track/067c8VTZUITWxzVgdm8lLw"
+  },
+  {
     "platform": "Spotify",
     "timestamp": "2026-12-11T19:22:21.442Z",
     "content": "DE DE MOUSE の「bubble marble girl」を聴きました",
@@ -54,12 +66,6 @@
     "url": "https://open.spotify.com/track/6utHGB4WtBZOUKbTeyi9xz"
   },
   {
-    "platform": "Spotify",
-    "timestamp": "2026-12-11T18:34:47.439Z",
-    "content": "DE DE MOUSE の「a thousand better things」を聴きました",
-    "url": "https://open.spotify.com/track/2XDDUAWwELCKR8WKKQcnLB"
-  },
-  {
     "platform": "Bluesky",
     "timestamp": "2026-12-11T18:16:55.856Z",
     "content": "この\"ちょくちょく\"が重なり続き、今年からの計測でニコられが100件を突破した（不本意）",
@@ -70,12 +76,6 @@
     "timestamp": "2026-12-11T02:43:27Z",
     "content": "WaveLauncher/WaveLauncher をStarしました",
     "url": "https://github.com/WaveLauncher/WaveLauncher"
-  },
-  {
-    "platform": "Steam",
-    "timestamp": "2026-12-10T13:42:45.000Z",
-    "content": "Magical Girl Witch Trials をプレイしました",
-    "url": "https://store.steampowered.com/app/3101040/"
   },
   {
     "platform": "Bluesky",
