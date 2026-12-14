@@ -1,7 +1,13 @@
 [
   {
+    "platform": "Spotify",
+    "timestamp": "2026-12-13T21:37:42.435Z",
+    "content": "Base Ball Bear の「kimino-me - + ICHIRO YAMAGUCHI from SAKANACTION」を聴きました",
+    "url": "https://open.spotify.com/track/0tGVufuDjK151784YiuKNT"
+  },
+  {
     "platform": "Steam",
-    "timestamp": "2026-12-13T08:36:56.000Z",
+    "timestamp": "2026-12-13T13:28:25.000Z",
     "content": "Magical Girl Witch Trials をプレイしました",
     "url": "https://store.steampowered.com/app/3101040/"
   },
@@ -10,6 +16,12 @@
     "timestamp": "2026-12-12T21:50:53.758Z",
     "content": "フリートークの鬼になりたいので、ランダムチャットに潜ったら、3人目で1時間喋ってしまった……",
     "url": "https://bsky.app/profile/did:plc:k4g5hz4ftdqedpb4fh6jo6fs/post/3n4ivarumfs2y"
+  },
+  {
+    "platform": "Spotify",
+    "timestamp": "2026-12-12T09:58:06.403Z",
+    "content": "Leroy Anderson の「The Typewriter」を聴きました",
+    "url": "https://open.spotify.com/track/4E6CRUiuKrTw6oVKKvFVwZ"
   },
   {
     "platform": "Spotify",
@@ -58,18 +70,6 @@
     "timestamp": "2026-12-11T18:49:10.831Z",
     "content": "DE DE MOUSE の「a dozen raindrops」を聴きました",
     "url": "https://open.spotify.com/track/1Gq1cHfpXNsQ1ve48gybZB"
-  },
-  {
-    "platform": "Spotify",
-    "timestamp": "2026-12-11T18:43:52.335Z",
-    "content": "DE DE MOUSE の「bedtime flight」を聴きました",
-    "url": "https://open.spotify.com/track/1JrZY0AsZ6Px2nbsJdcbXa"
-  },
-  {
-    "platform": "Spotify",
-    "timestamp": "2026-12-11T18:38:23.336Z",
-    "content": "DE DE MOUSE の「thursday waltz」を聴きました",
-    "url": "https://open.spotify.com/track/6utHGB4WtBZOUKbTeyi9xz"
   },
   {
     "platform": "Bluesky",
