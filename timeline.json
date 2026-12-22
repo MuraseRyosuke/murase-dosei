@@ -1,33 +1,69 @@
 [
   {
     "platform": "Spotify",
-    "timestamp": "2026-12-20T23:48:34.529Z",
-    "content": "LAUSBUB の「spin」を聴きました",
-    "url": "https://open.spotify.com/track/0uq0Jp3zg13qaq7PNikTJI"
+    "timestamp": "2026-12-22T09:17:48.462Z",
+    "content": "aiko の「ずっと」を聴きました",
+    "url": "https://open.spotify.com/track/5BvOTBSHlj7K3k0VQDszxM"
   },
   {
     "platform": "Spotify",
-    "timestamp": "2026-12-20T23:47:55.029Z",
-    "content": "LAUSBUB の「Michi-tono-Sogu」を聴きました",
-    "url": "https://open.spotify.com/track/5UOR9vextbapFyRawpCpxg"
+    "timestamp": "2026-12-22T09:12:48.763Z",
+    "content": "aiko の「花風」を聴きました",
+    "url": "https://open.spotify.com/track/1UcjbuZNU6DxOCzUQTLAOr"
   },
   {
     "platform": "Spotify",
-    "timestamp": "2026-12-20T23:43:29.432Z",
+    "timestamp": "2026-12-22T09:08:26.362Z",
+    "content": "aiko の「シアワセ」を聴きました",
+    "url": "https://open.spotify.com/track/7GQfPwW3gqjgJ303RhBjWV"
+  },
+  {
+    "platform": "Spotify",
+    "timestamp": "2026-12-22T09:03:02.051Z",
+    "content": "aiko の「初恋」を聴きました",
+    "url": "https://open.spotify.com/track/2knvEvplvPTEVVn2rAqXXr"
+  },
+  {
+    "platform": "Spotify",
+    "timestamp": "2026-12-22T08:55:26.466Z",
+    "content": "aiko の「かばん」を聴きました",
+    "url": "https://open.spotify.com/track/5Uwu6ldhh42M8r1VC92jmM"
+  },
+  {
+    "platform": "Spotify",
+    "timestamp": "2026-12-22T08:50:22.467Z",
+    "content": "aiko の「KissHug」を聴きました",
+    "url": "https://open.spotify.com/track/1zZcMbEEtixQYERk9GxorQ"
+  },
+  {
+    "platform": "Bluesky",
+    "timestamp": "2026-12-22T08:49:51.059Z",
+    "content": "Museの体験でメッチャいいのは、「最初にキャラクリをさせてる」ところだと思ってる\n自然に愛着湧くし、ClaudeやChatGPTやGeminiにAgent.mdを書かせても、結局ClaudeはClaudeだしChatGPTやGeminiも同じく。機能は後者の方がうまくできるのかもだけど、自分が決めた顔や名前のなんでも喋れるキャラが一体いるって相当な体験だと思ってる",
+    "url": "https://bsky.app/profile/did:plc:k4g5hz4ftdqedpb4fh6jo6fs/post/3n5aobdxgsk2r"
+  },
+  {
+    "platform": "Spotify",
+    "timestamp": "2026-12-22T08:44:18.772Z",
+    "content": "aiko の「花火」を聴きました",
+    "url": "https://open.spotify.com/track/7KkcqO8YYaATzaekOQOWaJ"
+  },
+  {
+    "platform": "Spotify",
+    "timestamp": "2026-12-22T08:39:36.769Z",
+    "content": "風のクロノアシリーズ サウンドチーム の「The Windmill Song」を聴きました",
+    "url": "https://open.spotify.com/track/0vRjc4jsxyypGIsSUyNsxu"
+  },
+  {
+    "platform": "Spotify",
+    "timestamp": "2026-12-22T08:36:21.674Z",
+    "content": "風のクロノアシリーズ サウンドチーム の「Darken」を聴きました",
+    "url": "https://open.spotify.com/track/3MG8CZ7ONAMxA6jNVepOMn"
+  },
+  {
+    "platform": "Spotify",
+    "timestamp": "2026-12-22T08:35:12.345Z",
     "content": "風のクロノアシリーズ サウンドチーム の「And I Begin To Wonder」を聴きました",
     "url": "https://open.spotify.com/track/3bTBrDoIi1fFUBsyTyfRrC"
-  },
-  {
-    "platform": "Spotify",
-    "timestamp": "2026-12-20T23:42:29.454Z",
-    "content": "Becky の「伝説のスタフィー」を聴きました",
-    "url": "https://open.spotify.com/track/6FbZEQhecNCKrv372vA8tm"
-  },
-  {
-    "platform": "Spotify",
-    "timestamp": "2026-12-20T23:37:34.468Z",
-    "content": "QUBIT の「Wonder World」を聴きました",
-    "url": "https://open.spotify.com/track/3hIcqzqrsi81Tskp2GKgJY"
   },
   {
     "platform": "GitHub",
@@ -42,45 +78,9 @@
     "url": "https://bsky.app/profile/did:plc:k4g5hz4ftdqedpb4fh6jo6fs/post/3n4xoxoqlk22r"
   },
   {
-    "platform": "Spotify",
-    "timestamp": "2026-12-18T00:53:32.365Z",
-    "content": "QUBIT の「Wonder World」を聴きました",
-    "url": "https://open.spotify.com/track/3hIcqzqrsi81Tskp2GKgJY"
-  },
-  {
-    "platform": "Spotify",
-    "timestamp": "2026-12-17T20:30:09.893Z",
-    "content": "Cornelius の「変わる消える」を聴きました",
-    "url": "https://open.spotify.com/track/7ElKMEJBVEvVuimhkeS114"
-  },
-  {
-    "platform": "Spotify",
-    "timestamp": "2026-12-17T20:30:01.083Z",
-    "content": "Cornelius の「変わる消える (feat. mei ehara)」を聴きました",
-    "url": "https://open.spotify.com/track/2cnbXSYlNkp8F9k5kkKBVQ"
-  },
-  {
-    "platform": "Spotify",
-    "timestamp": "2026-12-17T20:26:16.494Z",
-    "content": "Yumi Matsutoya の「天までとどけ」を聴きました",
-    "url": "https://open.spotify.com/track/51nLaDGkEkWY7M72p0Xv6E"
-  },
-  {
-    "platform": "Spotify",
-    "timestamp": "2026-12-16T09:39:08.697Z",
-    "content": "CHAGE and ASKA の「PRIDE」を聴きました",
-    "url": "https://open.spotify.com/track/53gui7H8qAukNU4YjScqWD"
-  },
-  {
     "platform": "Bluesky",
     "timestamp": "2026-12-15T13:32:59.155Z",
     "content": "Xreal One、何気なくアプデしたらさらに化けた、なんなんこいつ…（大褒め）",
     "url": "https://bsky.app/profile/did:plc:k4g5hz4ftdqedpb4fh6jo6fs/post/3n4pkt7av7c2y"
-  },
-  {
-    "platform": "Bluesky",
-    "timestamp": "2026-12-15T09:34:58.956Z",
-    "content": "ブラックフライデーにAmazonで買った商品が未だに届かない…",
-    "url": "https://bsky.app/profile/did:plc:k4g5hz4ftdqedpb4fh6jo6fs/post/3n4p5jm7zg225"
   }
 ]
