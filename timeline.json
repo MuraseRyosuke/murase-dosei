@@ -1,6 +1,30 @@
 [
   {
     "platform": "Spotify",
+    "timestamp": "2026-12-23T00:42:30.137Z",
+    "content": "aiko の「キラキラ」を聴きました",
+    "url": "https://open.spotify.com/track/1lc2SYwMzF8zLApd2SmqYe"
+  },
+  {
+    "platform": "Spotify",
+    "timestamp": "2026-12-23T00:00:16.144Z",
+    "content": "aiko の「向かいあわせ」を聴きました",
+    "url": "https://open.spotify.com/track/1HDJEgjauOi8eMPb6ZoALW"
+  },
+  {
+    "platform": "Spotify",
+    "timestamp": "2026-12-22T23:55:07.842Z",
+    "content": "aiko の「恋をしたのは」を聴きました",
+    "url": "https://open.spotify.com/track/1rzp3tKx4ryPkDS8R21pEv"
+  },
+  {
+    "platform": "Spotify",
+    "timestamp": "2026-12-22T23:47:27.742Z",
+    "content": "aiko の「もっと」を聴きました",
+    "url": "https://open.spotify.com/track/4M8hSjGZQgUtKpJoPQsTm3"
+  },
+  {
+    "platform": "Spotify",
     "timestamp": "2026-12-22T09:17:48.462Z",
     "content": "aiko の「ずっと」を聴きました",
     "url": "https://open.spotify.com/track/5BvOTBSHlj7K3k0VQDszxM"
@@ -40,30 +64,6 @@
     "timestamp": "2026-12-22T08:49:51.059Z",
     "content": "Museの体験でメッチャいいのは、「最初にキャラクリをさせてる」ところだと思ってる\n自然に愛着湧くし、ClaudeやChatGPTやGeminiにAgent.mdを書かせても、結局ClaudeはClaudeだしChatGPTやGeminiも同じく。機能は後者の方がうまくできるのかもだけど、自分が決めた顔や名前のなんでも喋れるキャラが一体いるって相当な体験だと思ってる",
     "url": "https://bsky.app/profile/did:plc:k4g5hz4ftdqedpb4fh6jo6fs/post/3n5aobdxgsk2r"
-  },
-  {
-    "platform": "Spotify",
-    "timestamp": "2026-12-22T08:44:18.772Z",
-    "content": "aiko の「花火」を聴きました",
-    "url": "https://open.spotify.com/track/7KkcqO8YYaATzaekOQOWaJ"
-  },
-  {
-    "platform": "Spotify",
-    "timestamp": "2026-12-22T08:39:36.769Z",
-    "content": "風のクロノアシリーズ サウンドチーム の「The Windmill Song」を聴きました",
-    "url": "https://open.spotify.com/track/0vRjc4jsxyypGIsSUyNsxu"
-  },
-  {
-    "platform": "Spotify",
-    "timestamp": "2026-12-22T08:36:21.674Z",
-    "content": "風のクロノアシリーズ サウンドチーム の「Darken」を聴きました",
-    "url": "https://open.spotify.com/track/3MG8CZ7ONAMxA6jNVepOMn"
-  },
-  {
-    "platform": "Spotify",
-    "timestamp": "2026-12-22T08:35:12.345Z",
-    "content": "風のクロノアシリーズ サウンドチーム の「And I Begin To Wonder」を聴きました",
-    "url": "https://open.spotify.com/track/3bTBrDoIi1fFUBsyTyfRrC"
   },
   {
     "platform": "GitHub",
