@@ -1,6 +1,24 @@
 [
   {
     "platform": "Spotify",
+    "timestamp": "2026-12-24T06:04:05.912Z",
+    "content": "KIRINJI の「クリスマスソングを何か」を聴きました",
+    "url": "https://open.spotify.com/track/3DrolrckYT2Ut05lOZvecy"
+  },
+  {
+    "platform": "Spotify",
+    "timestamp": "2026-12-24T05:59:18.515Z",
+    "content": "AKB48 の「Overtake(Team A)」を聴きました",
+    "url": "https://open.spotify.com/track/0AP7hKSkPTDmvjZeErHTTf"
+  },
+  {
+    "platform": "Spotify",
+    "timestamp": "2026-12-24T05:54:18.627Z",
+    "content": "T-SQUARE の「CLIMAX」を聴きました",
+    "url": "https://open.spotify.com/track/6HN4JRCPM6wAsB1wzS82QL"
+  },
+  {
+    "platform": "Spotify",
     "timestamp": "2026-12-23T17:47:42.652Z",
     "content": "T-SQUARE の「Believe」を聴きました",
     "url": "https://open.spotify.com/track/20ofbts1vuX7Sdp6dtdgCg"
@@ -40,24 +58,6 @@
     "timestamp": "2026-12-23T17:21:19.026Z",
     "content": "LF Kaiju の「winter ride (PangYa Online Bossa Nova)」を聴きました",
     "url": "https://open.spotify.com/track/1ZkyLxXMQLhAC3uJfGqrag"
-  },
-  {
-    "platform": "Spotify",
-    "timestamp": "2026-12-23T17:18:56.247Z",
-    "content": "LF Kaiju の「snowsscape (PangYa Online Bossa Nova)」を聴きました",
-    "url": "https://open.spotify.com/track/0I0uI4UdywJH43Ifa92oP2"
-  },
-  {
-    "platform": "Spotify",
-    "timestamp": "2026-12-23T17:15:44.799Z",
-    "content": "LF Kaiju の「rising sun (PangYa Online Bossa Nova)」を聴きました",
-    "url": "https://open.spotify.com/track/4JltJr2ZhnlR3jZiinFrlY"
-  },
-  {
-    "platform": "Spotify",
-    "timestamp": "2026-12-23T17:12:41.341Z",
-    "content": "LF Kaiju の「navy blue memory (PangYa Online Bossa Nova)」を聴きました",
-    "url": "https://open.spotify.com/track/7L7duiFwEQqzjPm6ttYjie"
   },
   {
     "platform": "GitHub",
