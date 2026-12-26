@@ -1,6 +1,12 @@
 [
   {
     "platform": "Spotify",
+    "timestamp": "2026-12-25T19:02:23.987Z",
+    "content": "CHAGE and ASKA の「YAH YAH YAH」を聴きました",
+    "url": "https://open.spotify.com/track/1xPJyWU404xqHVnvNhvVZ6"
+  },
+  {
+    "platform": "Spotify",
     "timestamp": "2026-12-25T19:02:21.645Z",
     "content": "CHAGE and ASKA の「LOVE SONG」を聴きました",
     "url": "https://open.spotify.com/track/7vAcRz6gXkPcklJ53L28vf"
@@ -54,12 +60,6 @@
     "url": "https://open.spotify.com/track/1FjTTH6zAX9Q4DJZWu05Er"
   },
   {
-    "platform": "Spotify",
-    "timestamp": "2026-12-25T06:08:11.519Z",
-    "content": "CHAGE and ASKA の「YAH YAH YAH」を聴きました",
-    "url": "https://open.spotify.com/track/1xPJyWU404xqHVnvNhvVZ6"
-  },
-  {
     "platform": "GitHub",
     "timestamp": "2026-12-23T07:35:35Z",
     "content": "google/artemis をStarしました",
@@ -70,11 +70,5 @@
     "timestamp": "2026-12-22T08:49:51.059Z",
     "content": "Museの体験でメッチャいいのは、「最初にキャラクリをさせてる」ところだと思ってる\n自然に愛着湧くし、ClaudeやChatGPTやGeminiにAgent.mdを書かせても、結局ClaudeはClaudeだしChatGPTやGeminiも同じく。機能は後者の方がうまくできるのかもだけど、自分が決めた顔や名前のなんでも喋れるキャラが一体いるって相当な体験だと思ってる",
     "url": "https://bsky.app/profile/did:plc:k4g5hz4ftdqedpb4fh6jo6fs/post/3n5aobdxgsk2r"
-  },
-  {
-    "platform": "GitHub",
-    "timestamp": "2026-12-19T03:55:07Z",
-    "content": "files-community/Files をStarしました",
-    "url": "https://github.com/files-community/Files"
   }
 ]
