@@ -1,5 +1,11 @@
 [
   {
+    "platform": "Spotify",
+    "timestamp": "2026-12-29T01:09:31.907Z",
+    "content": "P-MODEL の「KAMEARI POP - 2020 Remaster」を聴きました",
+    "url": "https://open.spotify.com/track/2w9k47LnQXx3Y5AdRqB2Di"
+  },
+  {
     "platform": "Pinterest",
     "timestamp": "2026-12-28T17:32:11.000Z",
     "content": "「Zfc - 概要 | ミラーレスカメラ | ニコン」をピンしました",
@@ -10,6 +16,12 @@
     "timestamp": "2026-12-28T13:25:28.520Z",
     "content": "AIでもの作るとき、作りたいものをどんなに稚拙でも良いから人間のみ（リサーチも可）で、頭の中にイメージを作る作業はマジで必要だと思う\nなんのビジョンもないままコンセプトだけ伝えたポン出しのもの、自分で作ったった感があるから、AIっぽいってことに意外と気づけないし、機能的に過不足がないとどこを直せば良いのか、錯覚というか目の慣れみたいな現象に陥りがちだと思う\n\nでもこれが難しい変なこと言ってるっていうのもわかる、実家の料理を「人の家のおにぎり」みたいな感覚で食べるのは実質的にできないよなぁと…",
     "url": "https://bsky.app/profile/did:plc:k4g5hz4ftdqedpb4fh6jo6fs/post/3n5qahqv36s2j"
+  },
+  {
+    "platform": "Spotify",
+    "timestamp": "2026-12-28T09:51:49.847Z",
+    "content": "P-MODEL の「子供たちどうも - 2020 Remaster」を聴きました",
+    "url": "https://open.spotify.com/track/1ByjIjX09AoUmkmtqvuFBn"
   },
   {
     "platform": "Spotify",
@@ -58,18 +70,6 @@
     "timestamp": "2026-12-27T17:17:36.383Z",
     "content": "FPM の「Black Dada」を聴きました",
     "url": "https://open.spotify.com/track/608haNOl09znG1PePcpYak"
-  },
-  {
-    "platform": "Spotify",
-    "timestamp": "2026-12-27T17:13:28.394Z",
-    "content": "FPM の「Wish You Were Here」を聴きました",
-    "url": "https://open.spotify.com/track/5CJbX0nu6QIVUbO6UK7FCp"
-  },
-  {
-    "platform": "Spotify",
-    "timestamp": "2026-12-27T17:08:29.091Z",
-    "content": "FPM の「I Was In Love」を聴きました",
-    "url": "https://open.spotify.com/track/3e2VjTYIizfEwA8VOdQGPn"
   },
   {
     "platform": "Steam",
