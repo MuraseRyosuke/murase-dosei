@@ -7,6 +7,12 @@
   },
   {
     "platform": "Spotify",
+    "timestamp": "2026-12-29T16:04:55.063Z",
+    "content": "Kaela Kimura の「Samantha」を聴きました",
+    "url": "https://open.spotify.com/track/1QeVyUFXjwTlM0FsVFnJuP"
+  },
+  {
+    "platform": "Spotify",
     "timestamp": "2026-12-29T07:47:07.952Z",
     "content": "Kaela Kimura の「Yellow」を聴きました",
     "url": "https://open.spotify.com/track/5qlkrbnzrNKttNtPo4eAnF"
@@ -54,12 +60,6 @@
     "url": "https://open.spotify.com/track/7BuQdKT3vAjAmaBFAYZrCg"
   },
   {
-    "platform": "Spotify",
-    "timestamp": "2026-12-29T07:00:17.186Z",
-    "content": "FPM の「If You Do, I Do (威風堂々)」を聴きました",
-    "url": "https://open.spotify.com/track/4DrWx5v1ERL0VntZ1j8XJp"
-  },
-  {
     "platform": "Pinterest",
     "timestamp": "2026-12-28T17:32:11.000Z",
     "content": "「Zfc - 概要 | ミラーレスカメラ | ニコン」をピンしました",
@@ -76,11 +76,5 @@
     "timestamp": "2026-12-27T13:58:38.000Z",
     "content": "Deviation Game をプレイしました",
     "url": "https://store.steampowered.com/app/3104020/"
-  },
-  {
-    "platform": "GitHub",
-    "timestamp": "2026-12-23T07:35:35Z",
-    "content": "google/artemis をStarしました",
-    "url": "https://github.com/google/artemis"
   }
 ]
