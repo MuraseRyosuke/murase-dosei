@@ -1,6 +1,12 @@
 [
   {
     "platform": "Spotify",
+    "timestamp": "2026-12-30T03:05:40.312Z",
+    "content": "Mrs. GREEN APPLE の「Brand New」を聴きました",
+    "url": "https://open.spotify.com/track/3Z8NMM7IRu4YKDHBo6vmX3"
+  },
+  {
+    "platform": "Spotify",
     "timestamp": "2026-12-29T07:47:07.952Z",
     "content": "Kaela Kimura の「Yellow」を聴きました",
     "url": "https://open.spotify.com/track/5qlkrbnzrNKttNtPo4eAnF"
@@ -52,12 +58,6 @@
     "timestamp": "2026-12-29T07:00:17.186Z",
     "content": "FPM の「If You Do, I Do (威風堂々)」を聴きました",
     "url": "https://open.spotify.com/track/4DrWx5v1ERL0VntZ1j8XJp"
-  },
-  {
-    "platform": "Spotify",
-    "timestamp": "2026-12-29T06:49:56.419Z",
-    "content": "RIDGE RACER Series の「REPLAY (TIME ATTACK)」を聴きました",
-    "url": "https://open.spotify.com/track/5tcgEGxCbIXf0P6tADcfQ0"
   },
   {
     "platform": "Pinterest",
