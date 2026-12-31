@@ -1,9 +1,33 @@
 [
   {
     "platform": "Spotify",
+    "timestamp": "2026-12-31T15:22:06.257Z",
+    "content": "Daft Punk の「Aerodynamic」を聴きました",
+    "url": "https://open.spotify.com/track/3H3cOQ6LBLSvmcaV7QkZEu"
+  },
+  {
+    "platform": "Spotify",
+    "timestamp": "2026-12-31T15:13:53.788Z",
+    "content": "Daft Punk の「Aerodynamic」を聴きました",
+    "url": "https://open.spotify.com/track/3H3cOQ6LBLSvmcaV7QkZEu"
+  },
+  {
+    "platform": "Spotify",
+    "timestamp": "2026-12-31T15:13:52.597Z",
+    "content": "Daft Punk の「One More Time」を聴きました",
+    "url": "https://open.spotify.com/track/0DiWol3AO6WpXZgp0goxAV"
+  },
+  {
+    "platform": "Spotify",
     "timestamp": "2026-12-31T08:37:24.689Z",
     "content": "Mondo Grosso の「Laughter in the rain」を聴きました",
     "url": "https://open.spotify.com/track/6rZjU93mL58vwilNzXQFYt"
+  },
+  {
+    "platform": "Spotify",
+    "timestamp": "2026-12-30T05:32:36.818Z",
+    "content": "Yes の「Roundabout (Early Rough Mix) - 2024 Remaster」を聴きました",
+    "url": "https://open.spotify.com/track/5nFfsC1pr6W5qK8RKSAHPM"
   },
   {
     "platform": "Spotify",
@@ -34,30 +58,6 @@
     "timestamp": "2026-12-29T07:40:01.052Z",
     "content": "Kaela Kimura の「memories - original version」を聴きました",
     "url": "https://open.spotify.com/track/0obl9lntwLOlfybkop0XNj"
-  },
-  {
-    "platform": "Spotify",
-    "timestamp": "2026-12-29T07:35:54.055Z",
-    "content": "Kaela Kimura の「マスタッシュ」を聴きました",
-    "url": "https://open.spotify.com/track/59KLCz65XimLjC3QI6kRwp"
-  },
-  {
-    "platform": "Spotify",
-    "timestamp": "2026-12-29T07:31:59.830Z",
-    "content": "Kaela Kimura の「どこ」を聴きました",
-    "url": "https://open.spotify.com/track/1OfTNkDMzOWOf6T80jVb8P"
-  },
-  {
-    "platform": "Spotify",
-    "timestamp": "2026-12-29T07:27:54.454Z",
-    "content": "Kaela Kimura の「BANZAI」を聴きました",
-    "url": "https://open.spotify.com/track/53oU2GHLpvwPwWJGm8npQp"
-  },
-  {
-    "platform": "Spotify",
-    "timestamp": "2026-12-29T07:23:18.953Z",
-    "content": "Kaela Kimura の「Butterfly」を聴きました",
-    "url": "https://open.spotify.com/track/4KFQ43lyjYoCtaIaeY21VQ"
   },
   {
     "platform": "Pinterest",
